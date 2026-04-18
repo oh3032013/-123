@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصميم صفحات هبوط احترافية | مبيعاتك تبدأ من هنا</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --accent: #f59e0b;
+            --success: #22c55e;
+            --dark: #0f172a;
+            --gray: #f8fafc;
+        }
+
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            color: #334155;
+            line-height: 1.8;
+            background-color: #fff;
+        }
+
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            color: white;
+            padding: 140px 0 200px;
+            text-align: center;
+        }
+
+
+        h1 {
+            font-size: 3.2rem;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+
+        .hero-desc {
+            font-size: 1.4rem;
+            max-width: 850px;
+            margin: 0 auto 50px;
+            opacity: 0.95;
+        }
+
+
+        .btn {
+            display: inline-block;
+            padding: 20px 50px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.4s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+
+
+        .btn-main {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+        }
+
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(245, 158, 11, 0.5);
+        }
+
+
+        .form-card {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+            max-width: 650px;
+            margin: -140px auto 100px;
+            position: relative;
+            z-index: 10;
+        }
+
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+
+        input, textarea {
+            width: 100%;
+            padding: 18px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 1rem;
+            outline-color: var(--primary);
+        }
+
+
+        section {
+            padding: 120px 0;
+        }
+
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+
+
+        .f-card {
+            text-align: center;
+            padding: 50px;
+            border-radius: 24px;
+            background: var(--gray);
+            transition: 0.3s;
+        }
+
+
+        .f-card:hover {
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+
+        .f-card i {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 30px;
+        }
+
+
+        .wa-button {
+            position: fixed;
+            bottom: 40px;
+            left: 40px;
+            background: var(--success);
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            box-shadow: 0 15px 30px rgba(34, 197, 94, 0.4);
+            z-index: 999;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.4rem; }
+            .form-card { padding: 30px; }
+        }
+    </style>
+
+
+</head>
+
+
+<body>
+
+
+    <header>
+        <div class="container">
+            <h1>نحول زوارك إلى عملاء فعليين</h1>
+            <p class="hero-desc">تصميم صفحات هبوط عصرية موجهة لزيادة المبيعات والتحويل الرقمي لشركتك في السوق السعودي.</p>
+            <a href="#quote" class="btn btn-main">اطلب استشارتك المجانية</a>
+        </div>
+    </header>
+
+
+    <div class="container" id="quote">
+        <div class="form-card">
+            <h2 style="text-align: center; margin-bottom: 40px;">سجل بياناتك للبدء</h2>
+            
+
+
+            <form action="send.php" method="POST">
+    
+                <div class="form-group">
+                    <input type="text" name="customer_name" placeholder="الاسم الكامل" required>
+                </div>
+
+
+                <div class="form-group">
+                    <input type="tel" name="customer_phone" placeholder="رقم الجوال" required>
+                </div>
+
+
+                <div class="form-group">
+                    <textarea name="customer_msg" rows="5" placeholder="تفاصيل الخدمة"></textarea>
+                </div>
+
+
+                <button type="submit" class="btn btn-main" style="width: 100%;">إرسال الطلب الآن</button>
+
+
+            </form>
+        </div>
+    </div>
+
+
+    <section class="container">
+        <div class="features-grid">
+            
+            <div class="f-card">
+                <i class="fas fa-bolt"></i>
+                <h3>سرعة فائقة</h3>
+                <p>كود نظيف ومحسّن يضمن تحميل الصفحة في أقل من ثانيتين.</p>
+            </div>
+
+
+            <div class="f-card">
+                <i class="fas fa-bullseye"></i>
+                <h3>استهداف دقيق</h3>
+                <p>هيكلية الصفحة مصممة لتقود الزائر مباشرة لاتخاذ إجراء.</p>
+            </div>
+
+
+            <div class="f-card">
+                <i class="fas fa-chart-bar"></i>
+                <h3>جاهزية التتبع</h3>
+                <p>تكامل تام مع Meta Pixel و Analytics لمتابعة حملاتك بدقة.</p>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <a href="https://wa.me/9665XXXXXXXX" class="wa-button" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2026</p>
+        </div>
+    </footer>
+
+
+    <script>
+
+
+        document.querySelector('form').addEventListener('submit', function() {
+            const btn = this.querySelector('button');
+            btn.innerText = 'جاري الإرسال...';
+            btn.style.opacity = '0.7';
+        });
+
+
+    </script>
+
+
+</body>
+</html>
